@@ -1,3 +1,8 @@
 fun main(args: Array<String>) {
-    println("Hello World!")
+    val archives = mutableListOf<Archive>()
+    val input = Console()
+
+    MenuArchives(archives, input).show()
+
+    println("Процесс завершён!")
 }
